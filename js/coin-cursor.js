@@ -11,7 +11,7 @@
 
   var css = '' +
     '.cc-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}' +
-    '.cc-bag{position:fixed;left:0;top:0;width:64px;height:auto;pointer-events:none;z-index:9999;transform-origin:50% 100%;will-change:transform,opacity;' +
+    '.cc-bag{position:fixed;left:0;top:0;width:60px;height:auto;pointer-events:none;z-index:9999;transform-origin:50% 100%;will-change:transform,opacity;' +
       'filter:drop-shadow(0 6px 10px rgba(10,35,80,.35))}' +
     '.cc-glow{position:fixed;left:0;top:0;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;pointer-events:none;z-index:9998;' +
       'background:radial-gradient(closest-side,rgba(255,236,170,.85),rgba(230,200,119,.45) 45%,rgba(230,200,119,0) 72%);opacity:0;mix-blend-mode:screen}' +
@@ -96,7 +96,7 @@
     if (e.button !== 0 || live > 5) return;
     var x = e.clientX, y = e.clientY;
     var bag = document.createElement('img'); bag.src = BAG; bag.alt = ''; bag.className = 'cc-bag';
-    var w = 64, h = Math.round(64 * 300 / 240);
+    var w = 60, h = Math.round(60 * 334 / 240);
     bag.style.setProperty('--x', (x - w / 2) + 'px');
     bag.style.setProperty('--y', (y - h + 8) + 'px');
     var glow = document.createElement('div'); glow.className = 'cc-glow';
